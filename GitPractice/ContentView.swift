@@ -13,6 +13,7 @@ struct ContentView: View {
             
             Text("Change 1!")
 
+            Text("I'm getting the hang of it!")
         }
         .padding()
     }
